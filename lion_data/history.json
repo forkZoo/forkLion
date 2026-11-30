@@ -6111,6 +6111,22 @@
         "special": "none"
       },
       "story": "Your lion rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-11-30T07:20:21.849361",
+      "dna_hash": "c0bbcf9679667f2f",
+      "generation": 1,
+      "mutation_count": 58,
+      "rarity_score": 21.666666666666668,
+      "traits": {
+        "body_color": "bronze",
+        "face_expression": "mischievous",
+        "accessory": "monocle",
+        "pattern": "gradient",
+        "background": "aurora",
+        "special": "none"
+      },
+      "story": "Your lion evolved! Changes: face_expression: happy \u2192 mischievous, background: volcano \u2192 aurora"
     }
   ]
 }
