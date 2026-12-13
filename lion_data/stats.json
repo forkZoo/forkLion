@@ -1,9 +1,9 @@
 {
-  "dna_hash": "e5fe772708a03fdd",
+  "dna_hash": "b4ab3a2b4cefeccd",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 69,
-  "rarity_score": 21.666666666666668,
+  "mutation_count": 70,
+  "rarity_score": 16.666666666666664,
   "parent_id": null,
   "traits": {
     "body_color": {
@@ -23,13 +23,13 @@
       "rarity": "common"
     },
     "background": {
-      "value": "space",
-      "rarity": "rare"
+      "value": "city",
+      "rarity": "uncommon"
     },
     "special": {
       "value": "none",
       "rarity": "common"
     }
   },
-  "last_updated": "2026-12-12T14:16:15.754373"
+  "last_updated": "2026-12-13T12:40:04.788272"
 }
