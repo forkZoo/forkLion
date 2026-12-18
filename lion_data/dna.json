@@ -1,14 +1,14 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "bd28e113ca198099",
-  "mutation_count": 73,
+  "dna_hash": "da4c924b2af21ada",
+  "mutation_count": 74,
   "birth_timestamp": 783954,
   "traits": {
     "body_color": {
-      "value": "bronze",
+      "value": "silver",
       "rarity": "uncommon",
-      "gene_sequence": "af0c9603"
+      "gene_sequence": "2066cd78"
     },
     "face_expression": {
       "value": "cool",
