@@ -6415,6 +6415,22 @@
         "special": "none"
       },
       "story": "Your lion rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-20T04:24:53.774532",
+      "dna_hash": "da4c924b2af21ada",
+      "generation": 1,
+      "mutation_count": 74,
+      "rarity_score": 26.666666666666668,
+      "traits": {
+        "body_color": "silver",
+        "face_expression": "cool",
+        "accessory": "halo",
+        "pattern": "gradient",
+        "background": "underwater",
+        "special": "none"
+      },
+      "story": "Your lion rested today. No visible changes."
     }
   ]
 }
