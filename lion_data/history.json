@@ -6447,6 +6447,22 @@
         "special": "none"
       },
       "story": "Your lion evolved! Changes: pattern: gradient \u2192 hearts"
+    },
+    {
+      "timestamp": "2026-12-22T06:06:11.808172",
+      "dna_hash": "236ccbc80a164be3",
+      "generation": 1,
+      "mutation_count": 75,
+      "rarity_score": 28.333333333333332,
+      "traits": {
+        "body_color": "silver",
+        "face_expression": "cool",
+        "accessory": "halo",
+        "pattern": "hearts",
+        "background": "underwater",
+        "special": "none"
+      },
+      "story": "Your lion rested today. No visible changes."
     }
   ]
 }
