@@ -90,7 +90,7 @@ In **Actions** → **Daily Evolution** → **Enable workflow**
 
 <!-- LION_STATS_START -->
 - **Generation**: 1
-- **Age**: 409 days
+- **Age**: 410 days
 - **Mutations**: 76
 - **Rarity Score**: 26.7/100
 <!-- LION_STATS_END -->
