@@ -6575,6 +6575,22 @@
         "special": "glow"
       },
       "story": "Your lion evolved! Changes: face_expression: cool \u2192 excited, special: none \u2192 glow"
+    },
+    {
+      "timestamp": "2026-12-30T05:41:28.074447",
+      "dna_hash": "fe1063c3a9d4a308",
+      "generation": 1,
+      "mutation_count": 78,
+      "rarity_score": 28.333333333333332,
+      "traits": {
+        "body_color": "brown",
+        "face_expression": "excited",
+        "accessory": "halo",
+        "pattern": "hearts",
+        "background": "underwater",
+        "special": "glow"
+      },
+      "story": "Your lion rested today. No visible changes."
     }
   ]
 }
