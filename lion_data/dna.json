@@ -1,8 +1,8 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "fe1063c3a9d4a308",
-  "mutation_count": 78,
+  "dna_hash": "d2bc9e2a072463b9",
+  "mutation_count": 80,
   "birth_timestamp": 783954,
   "traits": {
     "body_color": {
@@ -21,9 +21,9 @@
       "gene_sequence": "8e822e38"
     },
     "pattern": {
-      "value": "hearts",
+      "value": "swirls",
       "rarity": "uncommon",
-      "gene_sequence": "0ca89700"
+      "gene_sequence": "77089b66"
     },
     "background": {
       "value": "underwater",
@@ -31,10 +31,10 @@
       "gene_sequence": "cf097d16"
     },
     "special": {
-      "value": "glow",
-      "rarity": "uncommon",
-      "gene_sequence": "0903c0f5"
+      "value": "none",
+      "rarity": "common",
+      "gene_sequence": "9f7c3055"
     }
   },
-  "rarity_score": 28.333333333333332
+  "rarity_score": 26.666666666666668
 }
