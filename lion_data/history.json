@@ -6607,6 +6607,22 @@
         "special": "none"
       },
       "story": "Your lion evolved! Changes: pattern: hearts \u2192 swirls, special: glow \u2192 none"
+    },
+    {
+      "timestamp": "2027-01-01T06:01:43.079897",
+      "dna_hash": "d2bc9e2a072463b9",
+      "generation": 1,
+      "mutation_count": 80,
+      "rarity_score": 26.666666666666668,
+      "traits": {
+        "body_color": "brown",
+        "face_expression": "excited",
+        "accessory": "halo",
+        "pattern": "swirls",
+        "background": "underwater",
+        "special": "none"
+      },
+      "story": "Your lion rested today. No visible changes."
     }
   ]
 }
